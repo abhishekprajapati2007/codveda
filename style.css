@@ -1,0 +1,17 @@
+body{
+    background-color: antiquewhite;    
+}
+p{
+  text-align: center;
+}
+#navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: aqua;
+}
+#navbar :hover{
+    border: 2px solid white;
+}
+img{  
+    width: 100%;
+}
